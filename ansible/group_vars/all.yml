@@ -1,6 +1,0 @@
----
-app_image: "ghcr.io/azaleat0101/devops-ci-app"
-app_tag: "01ce8fc8332138a262f83beb5cd5f3979822e397"
-app_container_name: "devops-ci-app"
-app_host_port: 5000
-app_internal_port: 5000
